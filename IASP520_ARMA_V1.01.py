@@ -1,3 +1,4 @@
+import utils.session
 from yahoo_finance import Share
 from pandas import Series,DataFrame
 import pandas as pd
